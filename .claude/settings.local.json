@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem \"C:\\\\Users\\\\Pc\\\\AndroidStudioProjects\\\\FerreteraKeilita\")",
+      "Bash(Select-Object Name, LastWriteTime, Attributes)"
+    ]
+  }
+}
